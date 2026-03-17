@@ -17,8 +17,24 @@ Hoàn thiện layout các màn hình theo thiết kế Figma.
 
 Các màn hình cần thực hiện:
 
-* **Payment Screen**
-* **Success Screen**
+## Screenshots
+
+## Screenshots
+
+### Splash Screen
+![Splash](assets/images/splash.jpg)
+
+### Home Screen
+![Home](assets/images/home.jpg)
+
+### Scan Screen
+![Scan](assets/images/scan.jpg)
+
+### Payment Screen
+![Payment](assets/images/payment.jpg)
+
+### Success Screen
+![Success](assets/images/check.jpg)
 
 ## Điều hướng
 
